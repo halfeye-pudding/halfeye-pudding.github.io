@@ -1,1 +1,14 @@
-{"comment":"サンプルです。気象庁・ウェザーニューズ・Yahoo!天気の3サービスを確認したうえで、Museが毎朝ここを書き換えます。","conclusion":"折りたたみ傘があると安心","level":"folding","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/jp/20/4210/20201.html"},"sources_checked":["気象庁","ウェザーニューズ","Yahoo!天気"],"updated_at":"2026-12-17 08:00"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "現在から少なくとも9時頃まで雨が続く見込みです。7時台の雨が最も強まる見込みです。風も強まるため、傘の扱いには注意が必要です。",
+  "level": "umbrella",
+  "updated_at": "2026-12-17 03:22",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/jp/20/4210/20201.html"
+  }
+}
