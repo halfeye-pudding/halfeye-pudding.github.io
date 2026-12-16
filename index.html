@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>長野市の天気</title>
+<meta name="description" content="長野市中心部の天気。傘の要否を最初に、1時間ごとの予報と雨雲レーダーを続けて表示します。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>長野市の天気</h1>
+  <p class="place">長野市中心部</p>
+  <p class="updated" id="updatedAt">読み込み中…</p>
+</header>
+
+<main>
+  <section class="conclusion" id="conclusionCard" aria-live="polite">
+    <p class="conclusion-label">今日の傘</p>
+    <h2 id="conclusionTitle">判定中…</h2>
+    <p id="conclusionComment">予報を確認しています。</p>
+    <p class="conclusion-meta" id="conclusionMeta"></p>
+    <ul class="alerts" id="alerts" hidden></ul>
+  </section>
+
+  <section class="now" aria-label="現在の天気">
+    <div>
+      <p class="now-label">現在の気温</p>
+      <p class="now-temp"><span id="nowTemp">--</span><span class="unit">℃</span></p>
+      <p class="now-sub" id="nowSub">体感 --℃</p>
+    </div>
+    <div class="now-side">
+      <p id="nowWeather">--</p>
+      <p id="todayRange">最高 --℃ / 最低 --℃</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="hourlyTitle">
+    <div class="section-head">
+      <h2 id="hourlyTitle">1時間ごとの予報</h2>
+      <span class="hint">横にスクロール</span>
+    </div>
+    <div class="table-wrap" id="hourlyWrap">
+      <table class="hourly" id="hourlyTable">
+        <caption class="sr-only">1時間ごとの天気、気温、体感温度、降水確率、降水量</caption>
+        <thead><tr id="hourlyHead"><th scope="col" class="rowhead">項目</th></tr></thead>
+        <tbody id="hourlyBody"></tbody>
+      </table>
+      <p class="empty" id="hourlyEmpty">予報を読み込んでいます…</p>
+    </div>
+    <p class="note">降水確率・降水量は、その時刻までの1時間分です。例えば15時の値は14時台の雨を表します。</p>
+  </section>
+
+  <section aria-labelledby="radarTitle">
+    <div class="section-head">
+      <h2 id="radarTitle">雨雲レーダー</h2>
+      <span class="hint" id="radarTime">未読み込み</span>
+    </div>
+    <div class="radar-box">
+      <div id="map" role="img" aria-label="長野市周辺の雨雲レーダー地図"></div>
+      <div class="radar-controls">
+        <button type="button" id="radarPlay" disabled>再生</button>
+        <button type="button" id="radarLatest" disabled>最新の実況に戻る</button>
+        <span id="radarStatus">地図に近づくと読み込みます</span>
+      </div>
+      <div class="legend" aria-label="降水強度の凡例">
+        <span><i style="background:#a0d2ff"></i>弱い</span>
+        <span><i style="background:#218cff"></i>やや強い</span>
+        <span><i style="background:#fff500"></i>強い</span>
+        <span><i style="background:#ff2800"></i>激しい</span>
+        <span class="legend-unit">降水強度</span>
+      </div>
+    </div>
+    <p class="note">雨雲は気象庁の高解像度降水ナウキャストです。公式の警報・注意報は気象庁のページで確認してください。</p>
+  </section>
+
+  <section aria-labelledby="detailTitle">
+    <h2 id="detailTitle">今日の細部</h2>
+    <dl class="details" id="details">
+      <div><dt>風</dt><dd id="dWind">--</dd></div>
+      <div><dt>湿度</dt><dd id="dHumidity">--</dd></div>
+      <div><dt>UV指数</dt><dd id="dUv">--</dd></div>
+      <div><dt>日の出</dt><dd id="dSunrise">--</dd></div>
+      <div><dt>日の入り</dt><dd id="dSunset">--</dd></div>
+      <div><dt>最高 / 最低</dt><dd id="dRange">--</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="weeklyTitle">
+    <h2 id="weeklyTitle">週間予報</h2>
+    <div class="table-wrap">
+      <table class="weekly" id="weeklyTable">
+        <caption class="sr-only">週間予報</caption>
+        <thead><tr><th scope="col">日</th><th scope="col">天気</th><th scope="col">最高</th><th scope="col">最低</th><th scope="col">降水確率</th></tr></thead>
+        <tbody id="weeklyBody"><tr><td colspan="5">読み込み中…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="sourcesTitle">
+    <h2 id="sourcesTitle">各サービスの予報</h2>
+    <ul class="source-links" id="sourceLinks">
+      <li><a href="https://weathernews.jp/onebox/tenki/nagano/20201/" target="_blank" rel="noopener">ウェザーニューズ（長野市）</a></li>
+      <li><a href="https://weather.yahoo.co.jp/weather/jp/20/4210/20201.html" target="_blank" rel="noopener">Yahoo!天気（長野市）</a></li>
+      <li><a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&amp;area_code=200000" target="_blank" rel="noopener">気象庁（長野県）</a></li>
+    </ul>
+    <p class="note" id="sourcesChecked"></p>
+  </section>
+</main>
+
+<footer>
+  <p>天気予報データ: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>（CC BY 4.0）</p>
+  <p>雨雲レーダー: <a href="https://www.jma.go.jp/" target="_blank" rel="noopener">出典：気象庁ホームページ</a>（高解像度降水ナウキャストを加工して表示）</p>
+  <p>背景地図: <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">出典：国土地理院</a>（地理院タイル・淡色地図）</p>
+  <p>傘の要否は、取得した予報を基に本ページ独自の基準で判定しています。公式の警報・注意報ではありません。</p>
+  <p class="freshness" id="freshness"></p>
+</footer>
+
+<noscript><p class="noscript">このページの表示にはJavaScriptが必要です。気象庁のページで予報を確認してください。</p></noscript>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
