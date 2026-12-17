@@ -1,1 +1,14 @@
-{"comment":"朝から昼過ぎにかけて雨で、午前中が本降りの中心です。14時〜15時頃に雨は止んで曇りへ変わる見込みですが、夕方までは念のため傘を持ったままが安心です。気温は朝6℃前後、日中は9〜11℃くらいまで上がります。","conclusion":"傘を持っていこう","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市）","Yahoo!天気（長野市、7時発表）","気象庁（長野県北部、5時発表）"],"updated_at":"2026-12-17 07:57"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "現在は雨の時間帯で、14時頃に止む見込みです。10時台の雨が最も強まる見込みです。風も強まるため、傘の扱いには注意が必要です。",
+  "level": "umbrella",
+  "updated_at": "2026-12-17 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/jp/20/4210/20201.html"
+  }
+}
