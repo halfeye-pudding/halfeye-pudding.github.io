@@ -1,1 +1,14 @@
-{"comment":"朝は晴れ間もありますが、日中は雲が広がりやすく、夕方ごろまで所によりにわか雨や雪の可能性があります。まとまった降水の見込みは薄く、夜は次第に晴れ間が戻りそうです。昼前後は風も強まるため、折りたたみ傘と暖かい服装でどうぞ。","conclusion":"折りたたみ傘があると安心","level":"folding","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ","Yahoo!天気","気象庁"],"updated_at":"2026-12-18 07:57"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "まとまった降水の予想はありませんが、23時台は降水確率が高めで、にわか雨の可能性があります。風も強まるため、傘の扱いには注意が必要です。",
+  "level": "umbrella",
+  "updated_at": "2026-12-18 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/jp/20/4210/20201.html"
+  }
+}
