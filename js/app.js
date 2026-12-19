@@ -78,6 +78,8 @@ async function fetchJson(url, timeoutMs=10000){
 function openMeteoUrl(){
   const p = new URLSearchParams({
     latitude: LAT, longitude: LON, timezone: "Asia/Tokyo", forecast_days: "7",
+    // 既定は km/h。表示と強風判定（15 m/s）は m/s 前提なので明示する。
+    wind_speed_unit: "ms",
     current: "temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m",
     hourly: "temperature_2m,apparent_temperature,relative_humidity_2m,precipitation_probability,precipitation,rain,showers,snowfall,weather_code,wind_speed_10m,wind_gusts_10m,uv_index,is_day",
     daily: "weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max",
