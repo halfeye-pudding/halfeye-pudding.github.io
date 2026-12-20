@@ -1,1 +1,14 @@
-{"comment":"今日は雪の一日になりそうです。朝のうちは降ったり止んだりで、午前後半から夜にかけては雪が続きやすく、止むのは深夜以降の見込みです。最高気温は3〜5℃ほどで日中もあまり上がらず、夜は0℃前後まで下がります。降水確率は一日を通して高め（おおむね6〜9割）です。北寄りの風が午前を中心にやや強く、体感は数字以上に冷えそうです。傘に加えて、滑りにくい靴としっかりした防寒がおすすめです。夜は積雪や路面の凍結にも注意してください。情報源の間では、朝にいったん止む時間があるか、最高気温がどこまで上がるかに少し食い違いがありますが、雪が続くという結論は共通しています。","conclusion":"傘を持っていこう","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ（長野市、12月20日分）","Yahoo!天気（長野市、12月20日7時発表）","気象庁（長野県北部、12月20日5時発表）"],"updated_at":"2026-12-20 07:55"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "現在から少なくとも24時頃まで雨が続く見込みです。19時台の雨が最も強まる見込みです。",
+  "level": "umbrella",
+  "updated_at": "2026-12-20 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
+  }
+}
