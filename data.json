@@ -1,14 +1,1 @@
-{
-  "conclusion": "傘なしでよさそう",
-  "comment": "この先24時頃まで、まとまった雨や雪の予想はありません。",
-  "level": "none",
-  "updated_at": "2026-12-21 07:40",
-  "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
-  ],
-  "links": {
-    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
-    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
-    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
-  }
-}
+{"comment":"長野市は今日12月21日、未明までの雪は朝には止んでいて、午前中は雲が残り所により昼前まで霧の可能性がありますが、昼前から夕方・夜にかけて晴れる見通しです。雨や雪が新たに降る心配は小さく、降水確率は午前中が1割程度、昼以降はほぼ0%です。最高気温は4℃前後、朝の最低気温は-1℃前後で、夜も氷点下まで下がります。風は北寄りで強くはなさそうですが、未明の雪と氷点下で路面が凍っている所があるため、朝の外出は滑らないよう注意してください。傘はなしでよさそうで、服装は厚手のコートにマフラーや手袋があると安心です。情報源の違いとしては、晴れ間が広がる時刻の見立てが少し異なり、早ければ9時頃から、遅くても昼前頃から晴れる形で、大きな食い違いはありません。","conclusion":"傘なしでよさそう","level":"none","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ（長野市、12月21日分を確認）","Yahoo!天気（長野市、2026年12月21日7時00分発表）","気象庁（長野県北部、2026年12月21日5時00分発表）"],"updated_at":"2026-12-21 08:00"}
