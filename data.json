@@ -1,14 +1,1 @@
-{
-  "conclusion": "傘なしでよさそう",
-  "comment": "この先24時頃まで、まとまった雨や雪の予想はありません。",
-  "level": "none",
-  "updated_at": "2026-12-22 07:40",
-  "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
-  ],
-  "links": {
-    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
-    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
-    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
-  }
-}
+{"comment":"12月22日（火）は朝から夜24時頃まで、雨や雪の降る時間帯は見当たらず、傘は置いていってよさそうです。気象庁（長野県北部、22日5時発表）の降水確率は終日0％で、晴れ時々くもり、所により昼前まで霧の見通しです。ウェザーニュースとYahoo!天気（7時発表）も一日を通して晴れ中心で、3情報源とも降水なしで一致しています。食い違いは雲の量の表現くらいで、気象庁だけ時々くもりと霧に触れています。気温は朝の最低が氷点下3℃前後、昼過ぎの最高が7〜8℃程度まで上がる見込みで、寒暖差が大きめです。風は弱く、雪の心配もありませんが、朝は路面や水たまりの凍結にご注意ください。服装は朝に合わせた厚手の上着で、昼は日差しで和らぐぶん調節できる重ね着がおすすめです。","conclusion":"傘なしでよさそう","level":"none","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市、12月22日分を確認）","Yahoo!天気（長野市、12月22日7時00分発表）","気象庁（長野県北部、12月22日5時発表）"],"updated_at":"2026-12-22 07:56"}
