@@ -2,9 +2,9 @@
   "conclusion": "傘なしでよさそう",
   "comment": "この先24時頃まで、まとまった雨や雪の予想はありません。",
   "level": "none",
-  "updated_at": "2026-12-21 15:40",
+  "updated_at": "2026-12-21 17:40",
   "sources_checked": [
-    "Open-Meteo（制限のため15:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
