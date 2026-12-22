@@ -4,7 +4,7 @@
   "level": "none",
   "updated_at": "2026-12-22 12:40",
   "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
+    "Open-Meteo（制限のため12:40取得分を使用）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
