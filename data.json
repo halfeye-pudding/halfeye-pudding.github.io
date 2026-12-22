@@ -1,10 +1,10 @@
 {
-  "conclusion": "傘なしでよさそう",
-  "comment": "この先9時頃まで、まとまった雨や雪の予想はありません。",
-  "level": "none",
-  "updated_at": "2026-12-23 02:40",
+  "conclusion": "折りたたみ傘があると安心",
+  "comment": "まとまった降水の予想はありませんが、23時台は降水確率が高めで、にわか雨の可能性があります。",
+  "level": "folding",
+  "updated_at": "2026-12-23 05:40",
   "sources_checked": [
-    "Open-Meteo（制限のため02:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
