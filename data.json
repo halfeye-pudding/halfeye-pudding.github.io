@@ -1,14 +1,1 @@
-{
-  "conclusion": "折りたたみ傘があると安心",
-  "comment": "まとまった降水の予想はありませんが、23時台は降水確率が高めで、にわか雨の可能性があります。",
-  "level": "folding",
-  "updated_at": "2026-12-23 06:40",
-  "sources_checked": [
-    "Open-Meteo（制限のため06:40取得分を使用）"
-  ],
-  "links": {
-    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
-    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
-    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
-  }
-}
+{"comment":"12月23日（水）の長野市は、朝は晴れて昼過ぎから雲が増える見通しです。雨や雪が降るのは今日の日中ではなく、降り始めるとしても日付が変わる頃からで、夜遅い時間ほど雲が厚くなります。降水確率は夕方までほぼ0％、夜は1割程度と低めですが、情報源によっては深夜分を含めて3割程度と見るものもあり、帰りが0時を過ぎる場合は折りたたみ傘があると安心です。気温は朝の最低が氷点下2℃前後、日中の最高は9〜10℃前後で、情報源で1℃ほど差があります。午前中は所により霧が出る可能性があり、朝は路面や橋の上の凍結に注意してください。風は日中を通して弱く、雪の心配はありません。服装は、朝晩の冷え込みに備えた厚手のコートに手袋やマフラーが目安で、日中は少し緩められます。","conclusion":"日中は傘なしで大丈夫。深夜に帰るなら折りたたみ傘を","level":"folding","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市、12月23日分）","Yahoo!天気（長野市、12月23日分）","気象庁（長野県北部、12月23日5時発表）"],"updated_at":"2026-12-23 07:56"}
