@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "現在は雨の時間帯で、明日4時頃に止む見込みです。22時台の雨が最も強まる見込みです。",
+  "comment": "現在は雨の時間帯で、明日4時頃に止む見込みです。23時台の雨が最も強まる見込みです。",
   "level": "umbrella",
   "updated_at": "2026-12-23 22:40",
   "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
+    "Open-Meteo（制限のため22:40取得分を使用）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
