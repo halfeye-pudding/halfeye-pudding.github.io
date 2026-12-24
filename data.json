@@ -1,14 +1,1 @@
-{
-  "conclusion": "傘を持っていこう",
-  "comment": "現在は雨の時間帯で、16時頃に止む見込みです。14時台の雨が最も強まる見込みです。",
-  "level": "umbrella",
-  "updated_at": "2026-12-25 07:41",
-  "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
-  ],
-  "links": {
-    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
-    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
-    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
-  }
-}
+{"comment":"長野市は朝から昼過ぎにかけて雨で、朝のうちはみぞれや雪が混じる所もありそうです。降り方は午前遅くから昼頃にかけてが中心で、15時前後から次第に弱まり、夕方にはほぼ止んで曇り空に移る見込みです。ただ夕方以降も弱い降水が残る可能性は否定できないので、帰りが遅くなる場合も傘は手放さない方が安心です。最高気温は6℃前後、最低気温は2℃前後と、昨日の暖かさから一転して冷たい雨の一日になります。降水確率は午前・午後とも高めで、風は日中は南寄りでそれほど強くはなさそうです。濡れた路面は滑りやすくなり、朝の冷え込みで凍結しかけた場所もあるかもしれないので足元に注意を。厚手のコートにマフラーや手袋を添えた真冬の服装で、防水性のある靴がおすすめです。情報源の食い違いは、朝の降水が雨中心かみぞれ・雪混じりかという点と、夕方以降に弱い降水が残るかどうかで、止む時刻は15〜16時頃という見立てで概ね一致しています。","conclusion":"傘を持っていこう","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市、12月25日分・実況7時30分時点）","Yahoo!天気（長野市、2026年12月25日7時00分発表）","気象庁（長野県北部・長野地点、2026年12月25日5時00分発表）"],"updated_at":"2026-12-25 07:56"}
