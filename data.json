@@ -1,7 +1,7 @@
 {
-  "conclusion": "傘なしでよさそう",
-  "comment": "この先24時頃まで、まとまった雨や雪の予想はありません。",
-  "level": "none",
+  "conclusion": "傘を持っていこう",
+  "comment": "明日6時頃から雨が降り始め、少なくとも明日9時頃まで続く見込みです。",
+  "level": "umbrella",
   "updated_at": "2026-12-24 20:40",
   "sources_checked": [
     "Open-Meteo（制限のため20:40取得分を使用）"
