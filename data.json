@@ -1,1 +1,14 @@
-{"comment":"今日12月24日は朝のうち雲が多めで、日中は晴れ間もありそうですが、午後から夜にかけて再び曇りがちになる見通しです。まとまった雨や雪の予想はなく、降るとしても午後から夕方・夜のはじめにかけてごく弱いにわか雨程度でしょう。気象庁の長野県北部では降水確率は午前中が低め、昼から夜は20％ほどで、情報源によっては夕方にわずかな降水を見込むものと、終日降水なしとするものに分かれています。最高気温は10℃前後、朝の最低は1℃前後で、日中はこの時期としては比較的過ごしやすい一方、朝晩は冷え込みます。午後から夕方は北寄りの風がやや強まり、体感は気温より寒くなりそうです。雪や路面凍結の大きな心配は今日中はなさそうですが、朝の濡れた路面や日陰では足元にご注意ください。傘は大きなものは不要で、心配なら折りたたみ傘を。服装は朝晩に合わせた防寒の上着に、日中調節できる重ね着がおすすめです。","conclusion":"折りたたみ傘があると安心","level":"folding","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ（長野市、2026-12-24の時間別予報）","Yahoo!天気（長野市、2026-12-24 07:00発表）","気象庁（長野県北部・長野地点、2026-12-24 05:00発表）"],"updated_at":"2026-12-24 07:56"}
+{
+  "conclusion": "折りたたみ傘があると安心",
+  "comment": "16時頃から雨が降り始め、17時頃に止む見込みです。",
+  "level": "folding",
+  "updated_at": "2026-12-24 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
+  }
+}
