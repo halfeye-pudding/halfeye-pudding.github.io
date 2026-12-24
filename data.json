@@ -1,8 +1,8 @@
 {
-  "conclusion": "折りたたみ傘があると安心",
+  "conclusion": "傘を持っていこう",
   "comment": "16時頃から雨が降り始め、17時頃に止む見込みです。",
-  "level": "folding",
-  "updated_at": "2026-12-24 11:40",
+  "level": "umbrella",
+  "updated_at": "2026-12-24 12:41",
   "sources_checked": [
     "Open-Meteo（1時間毎自動更新）"
   ],
