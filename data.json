@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "6時頃から雨が降り始め、16時頃に止む見込みです。12時台の雨が最も強まる見込みです。",
+  "comment": "現在は雨の時間帯で、16時頃に止む見込みです。14時台の雨が最も強まる見込みです。",
   "level": "umbrella",
-  "updated_at": "2026-12-25 02:40",
+  "updated_at": "2026-12-25 06:40",
   "sources_checked": [
-    "Open-Meteo（制限のため02:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
