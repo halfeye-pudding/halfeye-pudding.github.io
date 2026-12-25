@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "現在は雨の時間帯で、4時頃に止む見込みです。6時頃から雪が降り始め、8時頃に止む見込みです。気温が0℃前後まで下がるため、路面の凍結にも注意してください。",
+  "comment": "まとまった降水の予想はありませんが、3時台は降水確率が高めで、にわか雨の可能性があります。",
   "level": "umbrella",
-  "updated_at": "2026-12-26 00:40",
+  "updated_at": "2026-12-26 03:40",
   "sources_checked": [
-    "Open-Meteo（制限のため00:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
