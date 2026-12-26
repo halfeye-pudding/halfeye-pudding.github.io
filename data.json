@@ -1,10 +1,10 @@
 {
   "conclusion": "折りたたみ傘があると安心",
-  "comment": "まとまった降水の予想はありませんが、17時台は降水確率が高めで、にわか雨の可能性があります。",
+  "comment": "まとまった降水の予想はありませんが、18時台は降水確率が高めで、にわか雨の可能性があります。",
   "level": "folding",
   "updated_at": "2026-12-26 17:40",
   "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
+    "Open-Meteo（制限のため17:40取得分を使用）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
