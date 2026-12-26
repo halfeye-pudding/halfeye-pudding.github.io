@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "まとまった降水の予想はありませんが、11時台は降水確率が高めで、にわか雨の可能性があります。",
+  "comment": "まとまった降水の予想はありませんが、12時台は降水確率が高めで、にわか雨の可能性があります。",
   "level": "umbrella",
-  "updated_at": "2026-12-26 10:40",
+  "updated_at": "2026-12-26 12:40",
   "sources_checked": [
-    "Open-Meteo（制限のため10:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
