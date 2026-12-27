@@ -1,14 +1,1 @@
-{
-  "conclusion": "傘を持っていこう",
-  "comment": "まとまった降水の予想はありませんが、23時台は降水確率が高めで、にわか雨の可能性があります。",
-  "level": "umbrella",
-  "updated_at": "2026-12-28 07:40",
-  "sources_checked": [
-    "Open-Meteo（1時間毎自動更新）"
-  ],
-  "links": {
-    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
-    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
-    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
-  }
-}
+{"comment":"朝から昼過ぎまでは晴れ間が中心で、降水の心配は小さめです。午後は次第に雲が増え、夕方以降、とくに夜のはじめ頃から降水の可能性が高まります。降り方は雨と雪で見方が分かれ、降り始めも午後の弱い降水から夜8時頃まで幅がありますが、夜に外出するなら傘があると安心です。最高気温は4〜6℃ほど、最低気温は-4℃前後で、朝は路面や水回りの凍結に注意してください。風はおおむね弱めの見通しです。厚手のコートに手袋やマフラーなど、真冬の防寒で出かけましょう。降水確率は午前は低く、夕方から夜は5割前後以上まで上がる見方がそろっています。","conclusion":"夜に備えて傘を持っていこう","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ（長野市、12月28日対象）","Yahoo!天気（長野市、2026年12月28日7時00分発表）","気象庁（長野県北部、2026年12月28日5時00分発表）"],"updated_at":"2026-12-28 07:56"}
