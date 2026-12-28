@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "21時頃から雨が降り始め、少なくとも24時頃まで続く見込みです。",
+  "comment": "まとまった降水の予想はありませんが、23時台は降水確率が高めで、にわか雨の可能性があります。",
   "level": "umbrella",
-  "updated_at": "2026-12-28 13:40",
+  "updated_at": "2026-12-28 15:41",
   "sources_checked": [
-    "Open-Meteo（制限のため13:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
