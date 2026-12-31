@@ -1,1 +1,14 @@
-{"comment":"長野市は午前中は晴れ間があり、昼過ぎから雲が増えて、17〜18時頃から雨が降り始め、夜遅くまで続く見込みです。最高気温は6〜9℃ほど、最低気温は-3〜-1℃ほどで、情報源により幅があります。降水確率は午前は低めですが、夕方以降は80〜90％程度まで上がります。風は南寄りで強くはなさそうですが、夜は雨に雪が混じる可能性もあり、朝の冷え込みで路面の凍結にも注意してください。日中だけの外出なら折りたたみ傘でも足りますが、夕方以降も外にいるならしっかりした傘が安心です。朝晩は氷点下になるため、厚手のコートに手袋やマフラーなど、防寒をしっかりしてお出かけください。雨の降り始めは17時頃と18時頃で見方が少し分かれ、最高気温の予想にも差があるため、夕方の予定は少し早めに雨へ備えるのがよさそうです。","conclusion":"夕方以降に備えて傘を持っていこう","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市、12月31日分）","Yahoo!天気（長野市、12月31日分）","気象庁（長野県北部、12月31日05時発表）"],"updated_at":"2026-12-31 07:55"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "18時頃から雨が降り始め、少なくとも24時頃まで続く見込みです。",
+  "level": "umbrella",
+  "updated_at": "2026-12-31 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
+  }
+}
