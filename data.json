@@ -1,1 +1,14 @@
-{"comment":"長野市は今日、朝は曇りで、9時頃から昼前までは雨が降りやすくなります。11時頃から13時頃にかけて雪へ変わり、午後は雪が続き、夕方から夜のはじめ頃に弱まるか止む見通しです。止む時刻は情報源で少し違い、夕方に曇りへ移ると見るものと、20時頃まで雪が残ると見るものがあります。気象庁の長野県北部（1日5時発表）も雪で、昼前からは所により雷を伴う可能性を示しています。最高気温は4〜6℃くらい、最低気温は-4〜-3℃くらいで、情報源により幅があります。降水確率は日中おおむね7割前後、夕方以降も5割前後と高めです。午後は北寄りの風が強まり、雪で見通しが悪くなったり、傘があおられたりしそうです。夕方以降は氷点下まで下がるため、濡れた路面や雪の残った場所の凍結に注意してください。外出にはしっかりした傘と、防水で滑りにくい靴、厚手のコートに手袋やマフラーなど真冬の服装が安心です。","conclusion":"傘を持っていこう。昼頃から雪に変わります","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニュース（長野市、1月1日分）","Yahoo!天気（長野市、1月1日分）","気象庁（長野県北部・長野、1月1日5時発表）"],"updated_at":"2027-01-01 07:56"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "現在は雨の時間帯で、16時頃に止む見込みです。16時頃から雪が降り始め、18時頃に止む見込みです。11時台の雨が最も強まる見込みです。気温が0℃前後まで下がるため、路面の凍結にも注意してください。",
+  "level": "umbrella",
+  "updated_at": "2027-01-01 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
+  }
+}
