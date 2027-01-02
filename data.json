@@ -1,10 +1,10 @@
 {
   "conclusion": "傘を持っていこう",
-  "comment": "現在から少なくとも24時頃まで雪が続く見込みです。雪は合計で約1cmほど積もる可能性があります。気温が0℃前後まで下がるため、路面の凍結にも注意してください。",
+  "comment": "現在から少なくとも24時頃まで雪が続く見込みです。20時台の雪が最も強まる見込みです。雪は合計で約2cmほど積もる可能性があります。気温が0℃前後まで下がるため、路面の凍結にも注意してください。",
   "level": "umbrella",
-  "updated_at": "2027-01-02 18:40",
+  "updated_at": "2027-01-02 20:40",
   "sources_checked": [
-    "Open-Meteo（制限のため18:40取得分を使用）"
+    "Open-Meteo（1時間毎自動更新）"
   ],
   "links": {
     "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
