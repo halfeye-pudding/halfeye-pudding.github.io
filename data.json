@@ -1,1 +1,14 @@
-{"comment":"今日は朝8時頃から雪が本降りになり、その後も夜まで降ったり弱まったりしながら続き、今日のうちに止む見込みは薄いです。深夜以降も雪が残るため、帰りが遅くなる場合も足元に注意してください。最高気温は1〜3℃ほど、最低気温は-6℃前後まで下がる見通しで、日中も氷点下に近い厳しい寒さです。降水確率は各時間帯とも高めで、情報源によって最高気温の見立てに少し差はありますが、雪が一日続く点では一致しています。午後は風がやや強まり、雪が横から吹き付けることもありそうです。北部では雷を伴う可能性も示されているため、急な強い降り方にも備えてください。傘はもちろん、厚手の防寒着・手袋・防水で滑りにくい靴がおすすめです。積雪と路面の凍結で歩行や交通が乱れるおそれがあるので、移動には余裕を持ってください。","conclusion":"一日雪です。傘と滑りにくい靴を","level":"umbrella","links":{"jma":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000","weathernews":"https://weathernews.jp/onebox/tenki/nagano/20201/","yahoo":"https://weather.yahoo.co.jp/weather/20/4810/20201.html"},"sources_checked":["ウェザーニューズ（長野市、1月2日分）","Yahoo!天気（長野市、1月2日分）","気象庁（長野県北部、1月2日5時発表）"],"updated_at":"2027-01-02 07:56"}
+{
+  "conclusion": "傘を持っていこう",
+  "comment": "現在は雪の時間帯で、12時頃に止む見込みです。12時頃から雨が降り始め、17時頃に止む見込みです。17時頃から雪が降り始め、少なくとも24時頃まで続く見込みです。22時台の雪が最も強まる見込みです。雪は合計で約4cmほど積もる可能性があります。気温が0℃前後まで下がるため、路面の凍結にも注意してください。",
+  "level": "umbrella",
+  "updated_at": "2027-01-02 09:40",
+  "sources_checked": [
+    "Open-Meteo（1時間毎自動更新）"
+  ],
+  "links": {
+    "jma": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=200000",
+    "weathernews": "https://weathernews.jp/onebox/tenki/nagano/20201/",
+    "yahoo": "https://weather.yahoo.co.jp/weather/20/4810/20201.html"
+  }
+}
